@@ -12,6 +12,10 @@ const APP_ROUTE = [
     path: '/portfolio',
     name: 'Portfolio'
   },
+  {
+    path: '/certifications',
+    name: 'Certifications'
+  },
   { path: '/about', name: 'About' },
   { path: '/contact', name: 'Contact' },
   {
