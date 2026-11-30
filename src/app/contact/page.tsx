@@ -1,6 +1,7 @@
 
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { SiFacebook } from 'react-icons/si'
 
 import {
   ArrowRight,
@@ -39,6 +40,8 @@ const LINKEDIN_URL =
 
 const GITHUB_URL =
   'https://github.com/pretom26'
+
+const FACEBOOK_URL = 'https://www.facebook.com/pretom.areefin.26'
 
 const PAGE_DESCRIPTION =
   'Contact Pretom Areefin Pranto for machine learning, AI research, software engineering, professional opportunities, and collaboration.'
@@ -194,10 +197,7 @@ const contactPageSchema = {
 
     email: SITE_AUTHOR.email,
 
-    sameAs: [
-      LINKEDIN_URL,
-      GITHUB_URL
-    ]
+    sameAs: [LINKEDIN_URL, GITHUB_URL, ...(FACEBOOK_URL ? [FACEBOOK_URL] : [])]
   }
 }
 
@@ -400,6 +400,38 @@ export default function ContactPage() {
                   </div>
 
                 </div>
+
+                {/* Facebook */}
+
+                {FACEBOOK_URL && (
+                  <div className='flex items-start gap-3'>
+                    <span className='rounded-lg bg-purple-100 p-2.5 text-purple-700 dark:bg-purple-950 dark:text-purple-300'>
+                      <SiFacebook
+                        size={20}
+                        aria-hidden='true'
+                      />
+                    </span>
+
+                    <div className='min-w-0'>
+                      <p className='text-xs font-semibold text-gray-500 uppercase dark:text-gray-400'>
+                        Social Profile
+                      </p>
+
+                      <a
+                        href={FACEBOOK_URL}
+                        target='_blank'
+                        rel='noopener noreferrer'
+                        className='mt-1 inline-flex items-center gap-1 text-sm font-medium text-gray-900 hover:text-purple-700 dark:text-gray-200 dark:hover:text-purple-300'
+                      >
+                        Facebook
+                        <ArrowUpRight
+                          size={15}
+                          aria-hidden='true'
+                        />
+                      </a>
+                    </div>
+                  </div>
+                )}
 
                 {/* GitHub */}
 
