@@ -1,5 +1,6 @@
 
 import { ShootingStarOverlay } from '@/components/site/ShootingStarOverlay'
+import { RyuAssistant } from '@/components/site/common/RyuAssistant'
 import { Footer, Header } from '@/components/site/common'
 import { Toaster } from '@/components/ui/sonner'
 
@@ -173,6 +174,7 @@ export default function RootLayout({
             richColors
           />
         </ThemeProvider>
+        <RyuAssistant />
       </body>
     </html>
   )

@@ -14,11 +14,11 @@ const basePath = process.env.BASE_PATH || ''
 
 const ContentSecurityPolicy = `
     default-src 'self';
-    script-src 'self' 'unsafe-eval' 'unsafe-inline' *.youtube.com *.twitter.com *.vercel-scripts.com giscus.app *.giscus.app *.googletagmanager.com cdn.jsdelivr.net pagead2.googlesyndication.com *.googlesyndication.com *.google.com *.googleadservices.com adservice.google.com *.gstatic.com *.doubleclick.net *.clarity.ms;
+    script-src 'self' 'unsafe-eval' 'unsafe-inline' *.youtube.com *.twitter.com *.vercel-scripts.com giscus.app *.giscus.app *.googletagmanager.com cdn.jsdelivr.net pagead2.googlesyndication.com *.googlesyndication.com *.google.com *.googleadservices.com adservice.google.com *.gstatic.com *.doubleclick.net *.clarity.ms https://challenges.cloudflare.com;
     child-src *.youtube.com *.google.com *.twitter.com giscus.app *.giscus.app;
     style-src 'self' 'unsafe-inline' *.googleapis.com *.unpkg.com *.giscus.app;
     img-src * blob: data:;
-    frame-src *.youtube.com *.google.com *.twitter.com giscus.app *.giscus.app *.googlesyndication.com *.doubleclick.net;
+    frame-src *.youtube.com *.google.com *.twitter.com giscus.app *.giscus.app *.googlesyndication.com *.doubleclick.net https://challenges.cloudflare.com;
     media-src 'none';
     connect-src *;
     font-src 'self' fonts.gstatic.com;

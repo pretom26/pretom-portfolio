@@ -2131,6 +2131,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@marsidev/react-turnstile@npm:^1.7.0":
+  version: 1.7.0
+  resolution: "@marsidev/react-turnstile@npm:1.7.0"
+  peerDependencies:
+    react: ^17.0.2 || ^18.0.0 || ^19.0
+    react-dom: ^17.0.2 || ^18.0.0 || ^19.0
+  checksum: 10c0/c0d287c51db262ba9708a1f67521a31a0909b6c51dcef4e241eadf5cf9565125f23a1d5768f1bcf85f8aad918c67cb47404d34b45cdc84d84050f705ce9f706e
+  languageName: node
+  linkType: hard
+
 "@mdx-js/mdx@npm:^3.0.1":
   version: 3.1.1
   resolution: "@mdx-js/mdx@npm:3.1.1"
@@ -4901,6 +4911,35 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@upstash/core-analytics@npm:^0.0.10":
+  version: 0.0.10
+  resolution: "@upstash/core-analytics@npm:0.0.10"
+  dependencies:
+    "@upstash/redis": "npm:^1.28.3"
+  checksum: 10c0/c90b1bfaf1f54eed8a48f2aa679f8e082083f49931cf08bd90a0a0035b010f65b6e7420268677f15df1d04687f7e5a9093320c591ef4dbd45d804ea83d890f3f
+  languageName: node
+  linkType: hard
+
+"@upstash/ratelimit@npm:^2.2.4":
+  version: 2.2.4
+  resolution: "@upstash/ratelimit@npm:2.2.4"
+  dependencies:
+    "@upstash/core-analytics": "npm:^0.0.10"
+  peerDependencies:
+    "@upstash/redis": ^1.41.1
+  checksum: 10c0/e4ed6ebc97d4525d30f93023a529a1980856fb9eae3d6b8e9fc3328419b0daacd3d59609a6c1b9ddd9e4e8cb72c118c53604945252d2a0d769e1077fa03a64d7
+  languageName: node
+  linkType: hard
+
+"@upstash/redis@npm:^1.28.3, @upstash/redis@npm:^1.41.1":
+  version: 1.41.1
+  resolution: "@upstash/redis@npm:1.41.1"
+  dependencies:
+    uncrypto: "npm:^0.1.3"
+  checksum: 10c0/52756f15da32ac153552303601d8eea7a6da6169ff8ddd78b954cf8ea5c66e2f996b67fc5025c3332e39959b622c768ee5399ac7012dc1a996e6a868d88e692f
+  languageName: node
+  linkType: hard
+
 "@vercel/analytics@npm:^1.6.1":
   version: 1.6.1
   resolution: "@vercel/analytics@npm:1.6.1"
@@ -5150,6 +5189,7 @@ __metadata:
     "@ducanh2912/next-pwa": "npm:^10.2.9"
     "@giscus/react": "npm:^3.1.0"
     "@ianvs/prettier-plugin-sort-imports": "npm:^4.7.1"
+    "@marsidev/react-turnstile": "npm:^1.7.0"
     "@microsoft/clarity": "npm:^1.0.2"
     "@neondatabase/serverless": "npm:^1.1.0"
     "@supabase/supabase-js": "npm:^2.86.2"
@@ -5163,6 +5203,8 @@ __metadata:
     "@types/react-dom": "npm:19.2.3"
     "@types/three": "npm:^0.184.1"
     "@typescript-eslint/eslint-plugin": "npm:^8.48.1"
+    "@upstash/ratelimit": "npm:^2.2.4"
+    "@upstash/redis": "npm:^1.41.1"
     "@vercel/analytics": "npm:^1.6.1"
     "@vercel/og": "npm:^0.8.5"
     "@vercel/speed-insights": "npm:^1.3.1"
@@ -5201,6 +5243,7 @@ __metadata:
     react: "npm:19.2.1"
     react-dom: "npm:19.2.1"
     react-icons: "npm:5.5.0"
+    react-markdown: "npm:^10.1.0"
     reading-time: "npm:^1.5.0"
     refractor: "npm:^4.8.0"
     rehype-katex: "npm:^7.0.1"
@@ -8878,6 +8921,13 @@ __metadata:
     "@types/react":
       optional: true
   checksum: 10c0/af93dc554eb47633a2a8d1a5c9276768730606fd30f7355de30e02ad6ef16bb269b0e4b4ae7190ba1a056da43acf2c17cd4fae0f3981486d117f6b3646245974
+  languageName: node
+  linkType: hard
+
+"html-url-attributes@npm:^3.0.0":
+  version: 3.0.1
+  resolution: "html-url-attributes@npm:3.0.1"
+  checksum: 10c0/496e4908aa8b77665f348b4b03521901794f648b8ac34a581022cd6f2c97934d5c910cd91bc6593bbf2994687549037bc2520fcdc769b31484f29ffdd402acd0
   languageName: node
   linkType: hard
 
@@ -12590,6 +12640,28 @@ __metadata:
   languageName: node
   linkType: hard
 
+"react-markdown@npm:^10.1.0":
+  version: 10.1.0
+  resolution: "react-markdown@npm:10.1.0"
+  dependencies:
+    "@types/hast": "npm:^3.0.0"
+    "@types/mdast": "npm:^4.0.0"
+    devlop: "npm:^1.0.0"
+    hast-util-to-jsx-runtime: "npm:^2.0.0"
+    html-url-attributes: "npm:^3.0.0"
+    mdast-util-to-hast: "npm:^13.0.0"
+    remark-parse: "npm:^11.0.0"
+    remark-rehype: "npm:^11.0.0"
+    unified: "npm:^11.0.0"
+    unist-util-visit: "npm:^5.0.0"
+    vfile: "npm:^6.0.0"
+  peerDependencies:
+    "@types/react": ">=18"
+    react: ">=18"
+  checksum: 10c0/4a5dc7d15ca6d05e9ee95318c1904f83b111a76f7588c44f50f1d54d4c97193b84e4f64c4b592057c989228238a2590306cedd0c4d398e75da49262b2b5ae1bf
+  languageName: node
+  linkType: hard
+
 "react-property@npm:2.0.2":
   version: 2.0.2
   resolution: "react-property@npm:2.0.2"
@@ -14651,6 +14723,13 @@ __metadata:
     has-symbols: "npm:^1.1.0"
     which-boxed-primitive: "npm:^1.1.1"
   checksum: 10c0/7dbd35ab02b0e05fe07136c72cb9355091242455473ec15057c11430129bab38b7b3624019b8778d02a881c13de44d63cd02d122ee782fb519e1de7775b5b982
+  languageName: node
+  linkType: hard
+
+"uncrypto@npm:^0.1.3":
+  version: 0.1.3
+  resolution: "uncrypto@npm:0.1.3"
+  checksum: 10c0/74a29afefd76d5b77bedc983559ceb33f5bbc8dada84ff33755d1e3355da55a4e03a10e7ce717918c436b4dfafde1782e799ebaf2aadd775612b49f7b5b2998e
   languageName: node
   linkType: hard
 
