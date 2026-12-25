@@ -246,8 +246,10 @@ async function verifyTurnstile(
   )
 
   if (!response.ok) {
+    console.error('Ryu AI service status:', response.status)
+
     throw new RyuError(
-      'Security verification unavailable.',
+      `Ryu is temporarily unavailable. Diagnostic code: AI-${response.status}`,
       503
     )
   }
